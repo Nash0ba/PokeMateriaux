@@ -2,7 +2,6 @@
 *.o
 *.i
 *.elf
-!data/*.gba
 *.sgm
 *.sa1
 *.ss[0-9]
